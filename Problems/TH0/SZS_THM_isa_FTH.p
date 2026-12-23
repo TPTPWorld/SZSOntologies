@@ -1,5 +1,5 @@
 %------------------------------------------------------------------------------
-% File     : SZS_THM_isa_FTH : SZS Ontologies v1.0.0.
+% File     : SZS_THM_isa_FTH : SZS Ontologies v1.2.0.
 % Domain   : Knowledge Representation
 % Problem  : THM isa FTH
 % Version  : Especial.

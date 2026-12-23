@@ -1,5 +1,5 @@
 %------------------------------------------------------------------------------
-% File     : SZS_FSA_isa_SAT : SZS Ontologies v1.0.0.
+% File     : SZS_FSA_isa_SAT : SZS Ontologies v1.2.0.
 % Domain   : Knowledge Representation
 % Problem  : FSA isa SAT
 % Version  : Especial.

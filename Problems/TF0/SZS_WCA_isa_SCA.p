@@ -1,5 +1,5 @@
 %------------------------------------------------------------------------------
-% File     : SZS_WCA_isa_SCA : SZS Ontologies v1.0.0.
+% File     : SZS_WCA_isa_SCA : SZS Ontologies v1.2.0.
 % Domain   : Knowledge Representation
 % Problem  : WCA isa SCA
 % Version  : Especial.

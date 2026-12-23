@@ -1,5 +1,5 @@
 %------------------------------------------------------------------------------
-% File     : SZS_TAU_isa_FTT : SZS Ontologies v1.0.0.
+% File     : SZS_TAU_isa_FTT : SZS Ontologies v1.2.0.
 % Domain   : Knowledge Representation
 % Problem  : TAU isa FTT
 % Version  : Especial.

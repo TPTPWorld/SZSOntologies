@@ -1,5 +1,5 @@
 %------------------------------------------------------------------------------
-% File     : SZS_MEX_isa_SAT : SZS Ontologies v1.0.0.
+% File     : SZS_MEX_isa_SAT : SZS Ontologies v1.2.0.
 % Domain   : Knowledge Representation
 % Problem  : MEX isa SAT
 % Version  : Especial.

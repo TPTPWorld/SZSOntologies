@@ -1,5 +1,5 @@
 %------------------------------------------------------------------------------
-% File     : SZS_CAX_isa_CTH : SZS Ontologies v1.0.0.
+% File     : SZS_CAX_isa_CTH : SZS Ontologies v1.2.0.
 % Domain   : Knowledge Representation
 % Problem  : CAX isa CTH
 % Version  : Especial.

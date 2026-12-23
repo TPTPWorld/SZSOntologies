@@ -1,5 +1,5 @@
 %------------------------------------------------------------------------------
-% File     : SZS_WTH_isa_WEC : SZS Ontologies v1.0.0.
+% File     : SZS_WTH_isa_WEC : SZS Ontologies v1.2.0.
 % Domain   : Knowledge Representation
 % Problem  : WTH isa WEC
 % Version  : Especial.

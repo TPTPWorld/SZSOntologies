@@ -1,5 +1,5 @@
 %------------------------------------------------------------------------------
-% File     : SZS_WUC_isa_UNC : SZS Ontologies v1.0.0.
+% File     : SZS_WUC_isa_UNC : SZS Ontologies v1.2.0.
 % Domain   : Knowledge Representation
 % Problem  : WUC isa UNC
 % Version  : Especial.

@@ -4,7 +4,10 @@
 ISABELLE ?= /Users/geoff/MyApplications/TPTPWorld/Isabelle2025-2.app/bin/isabelle
 OUT := $(CURDIR)/output
 
-.PHONY: build pdf problems relations atp clean
+# The last "% vX.Y.Z - ..." line of the changelog in the BNF header.
+VERSION = $(shell sed -n 's/^% \(v[0-9][0-9.]*\) - .*/\1/p' BNF/SZSOntology.bnf | tail -n 1)
+
+.PHONY: build pdf version problems relations atp clean
 
 build:
 	$(ISABELLE) build -D .
@@ -12,6 +15,13 @@ build:
 pdf: build
 	$(ISABELLE) document -d . -P $(OUT) SZS_Ontologies
 	@echo "$(OUT)/document.pdf"
+
+# Writes the BNF's version into SZS_TPTP.thy and re-exports Problems/.
+version:
+	test -n "$(VERSION)"
+	sed -i.bak 's/SZS Ontologies v[0-9.]*[0-9]\./SZS Ontologies $(VERSION)./' SZS_Ontologies/SZS_TPTP.thy
+	rm SZS_Ontologies/SZS_TPTP.thy.bak
+	$(MAKE) problems
 
 # Problems/ is committed; CI fails if it differs from this export.
 problems: build

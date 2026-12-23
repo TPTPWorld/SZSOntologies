@@ -1,5 +1,5 @@
 %------------------------------------------------------------------------------
-% File     : SZS_NOC_isa_SAT : SZS Ontologies v1.0.0.
+% File     : SZS_NOC_isa_SAT : SZS Ontologies v1.2.0.
 % Domain   : Knowledge Representation
 % Problem  : NOC isa SAT
 % Version  : Especial.

@@ -1,5 +1,5 @@
 %------------------------------------------------------------------------------
-% File     : SZS_ECT_isa_ETA : SZS Ontologies v1.0.0.
+% File     : SZS_ECT_isa_ETA : SZS Ontologies v1.2.0.
 % Domain   : Knowledge Representation
 % Problem  : ECT isa ETA
 % Version  : Especial.

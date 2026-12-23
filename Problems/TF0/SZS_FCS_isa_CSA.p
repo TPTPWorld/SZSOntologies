@@ -1,5 +1,5 @@
 %------------------------------------------------------------------------------
-% File     : SZS_FCS_isa_CSA : SZS Ontologies v1.0.0.
+% File     : SZS_FCS_isa_CSA : SZS Ontologies v1.2.0.
 % Domain   : Knowledge Representation
 % Problem  : FCS isa CSA
 % Version  : Especial.

@@ -1,5 +1,5 @@
 %------------------------------------------------------------------------------
-% File     : SZS_SAT_isa_CUP : SZS Ontologies v1.0.0.
+% File     : SZS_SAT_isa_CUP : SZS Ontologies v1.2.0.
 % Domain   : Knowledge Representation
 % Problem  : SAT isa CUP
 % Version  : Especial.

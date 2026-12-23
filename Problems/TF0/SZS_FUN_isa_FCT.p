@@ -1,5 +1,5 @@
 %------------------------------------------------------------------------------
-% File     : SZS_FUN_isa_FCT : SZS Ontologies v1.0.0.
+% File     : SZS_FUN_isa_FCT : SZS Ontologies v1.2.0.
 % Domain   : Knowledge Representation
 % Problem  : FUN isa FCT
 % Version  : Especial.
