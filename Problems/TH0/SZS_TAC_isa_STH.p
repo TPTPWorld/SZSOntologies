@@ -1,5 +1,5 @@
 %------------------------------------------------------------------------------
-% File     : SZS_TAC_isa_STH : SZS Ontologies v1.0.0.
+% File     : SZS_TAC_isa_STH : SZS Ontologies v1.2.0.
 % Domain   : Knowledge Representation
 % Problem  : TAC isa STH
 % Version  : Especial.

@@ -1,5 +1,5 @@
 %------------------------------------------------------------------------------
-% File     : SZS_EQV_isa_MEX : SZS Ontologies v1.0.0.
+% File     : SZS_EQV_isa_MEX : SZS Ontologies v1.2.0.
 % Domain   : Knowledge Representation
 % Problem  : EQV isa MEX
 % Version  : Especial.

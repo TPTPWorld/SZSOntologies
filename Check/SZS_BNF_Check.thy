@@ -159,7 +159,7 @@ lemma file_szs_rule:
 
 lemma file_rules_partitioned:
   "same_set (map fst file_rules)
-     (''<SZS>'' # ''<inference_status_value>'' #
+     (''<SZS>'' # ''<status_value>'' #
       map fst (file_success @ file_nosuccess @ file_dataform))"
   by eval
 
@@ -183,8 +183,8 @@ lemma file_success_is_derived: "same_rules file_success success_rules"
   by eval
 
 lemma file_inference_status_values:
-  "distinct (rule_alts file_rules ''<inference_status_value>'') \<and>
-   same_set (rule_alts file_rules ''<inference_status_value>'')
+  "distinct (rule_alts file_rules ''<status_value>'') \<and>
+   same_set (rule_alts file_rules ''<status_value>'')
             (map status_value inference_status_values)"
   by eval
 

@@ -1,5 +1,5 @@
 %------------------------------------------------------------------------------
-% File     : SZS_SCC_isa_CAX : SZS Ontologies v1.0.0.
+% File     : SZS_SCC_isa_CAX : SZS Ontologies v1.2.0.
 % Domain   : Knowledge Representation
 % Problem  : SCC isa CAX
 % Version  : Especial.

@@ -1,5 +1,5 @@
 %------------------------------------------------------------------------------
-% File     : SZS_UNS_isa_CEQ : SZS Ontologies v1.0.0.
+% File     : SZS_UNS_isa_CEQ : SZS Ontologies v1.2.0.
 % Domain   : Knowledge Representation
 % Problem  : UNS isa CEQ
 % Version  : Especial.

@@ -1,5 +1,5 @@
 %------------------------------------------------------------------------------
-% File     : SZS_CEQ_isa_SCT : SZS Ontologies v1.0.0.
+% File     : SZS_CEQ_isa_SCT : SZS Ontologies v1.2.0.
 % Domain   : Knowledge Representation
 % Problem  : CEQ isa SCT
 % Version  : Especial.

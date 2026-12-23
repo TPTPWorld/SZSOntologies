@@ -1,5 +1,5 @@
 %------------------------------------------------------------------------------
-% File     : SZS_WCC_isa_ETA : SZS Ontologies v1.0.0.
+% File     : SZS_WCC_isa_ETA : SZS Ontologies v1.2.0.
 % Domain   : Knowledge Representation
 % Problem  : WCC isa ETA
 % Version  : Especial.

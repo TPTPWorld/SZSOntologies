@@ -1,5 +1,5 @@
 %------------------------------------------------------------------------------
-% File     : SZS_UCA_isa_SCC : SZS Ontologies v1.0.0.
+% File     : SZS_UCA_isa_SCC : SZS Ontologies v1.2.0.
 % Domain   : Knowledge Representation
 % Problem  : UCA isa SCC
 % Version  : Especial.

@@ -567,7 +567,7 @@ definition szs_rule :: production where
 
 definition inference_status_rule :: production where
   "inference_status_rule =
-     (''<inference_status_value>'', map status_value inference_status_values)"
+     (''<status_value>'', map status_value inference_status_values)"
 
 definition all_rules :: "production list" where
   "all_rules =

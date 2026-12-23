@@ -1,5 +1,5 @@
 %------------------------------------------------------------------------------
-% File     : SZS_ETH_isa_ECA : SZS Ontologies v1.0.0.
+% File     : SZS_ETH_isa_ECA : SZS Ontologies v1.2.0.
 % Domain   : Knowledge Representation
 % Problem  : ETH isa ECA
 % Version  : Especial.

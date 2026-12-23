@@ -1,4 +1,8 @@
 %------------------------------------------------------------------------------
+% v1.0.0 - First release.
+% v1.1.0 - Added InstructionsOut to the NoSuccess ontology.
+% v1.2.0 - Renamed <inference_status_value> to <status_value>.
+%------------------------------------------------------------------------------
 %----The SZS ontologies, generated from SZS_BNF.thy
 
 %----A status value, as used in a % SZS status line
@@ -185,7 +189,7 @@
 <None>                   ::= None
 
 %----A success ontology value inside a TPTP inference record
-<inference_status_value> ::= suc | ssu | unp | sap | tap | esa | eta | sat |
+<status_value>           ::= suc | ssu | unp | sap | tap | esa | eta | sat |
                              fsa | thm | fth | sth | eqv | tac | wec | eth |
                              tau | ftt | wtc | wth | mex | noc | cax | sca |
                              tca | wca | cup | csp | ctp | ecs | eca | csa |

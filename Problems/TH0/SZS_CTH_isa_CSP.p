@@ -1,5 +1,5 @@
 %------------------------------------------------------------------------------
-% File     : SZS_CTH_isa_CSP : SZS Ontologies v1.0.0.
+% File     : SZS_CTH_isa_CSP : SZS Ontologies v1.2.0.
 % Domain   : Knowledge Representation
 % Problem  : CTH isa CSP
 % Version  : Especial.

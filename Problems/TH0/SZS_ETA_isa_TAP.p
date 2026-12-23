@@ -1,5 +1,5 @@
 %------------------------------------------------------------------------------
-% File     : SZS_ETA_isa_TAP : SZS Ontologies v1.0.0.
+% File     : SZS_ETA_isa_TAP : SZS Ontologies v1.2.0.
 % Domain   : Knowledge Representation
 % Problem  : ETA isa TAP
 % Version  : Especial.

@@ -1,5 +1,5 @@
 %------------------------------------------------------------------------------
-% File     : SZS_SCT_isa_CSA : SZS Ontologies v1.0.0.
+% File     : SZS_SCT_isa_CSA : SZS Ontologies v1.2.0.
 % Domain   : Knowledge Representation
 % Problem  : SCT isa CSA
 % Version  : Especial.

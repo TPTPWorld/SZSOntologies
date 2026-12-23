@@ -1,5 +1,5 @@
 %------------------------------------------------------------------------------
-% File     : SZS_ESA_isa_UNP : SZS Ontologies v1.0.0.
+% File     : SZS_ESA_isa_UNP : SZS Ontologies v1.2.0.
 % Domain   : Knowledge Representation
 % Problem  : ESA isa UNP
 % Version  : Especial.

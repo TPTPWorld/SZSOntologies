@@ -327,7 +327,7 @@ definition hrule :: string where
 definition header :: "string \<Rightarrow> success \<Rightarrow> success \<Rightarrow> string list" where
   "header lang s t =
      [hrule,
-      ''% File     : '' @ problem_name s t @ '' : SZS Ontologies v1.0.0.'',
+      ''% File     : '' @ problem_name s t @ '' : SZS Ontologies v1.2.0.'',
       ''% Domain   : Knowledge Representation'',
       ''% Problem  : '' @ mnemonic s @ '' isa '' @ mnemonic t,
       ''% Version  : Especial.'',
